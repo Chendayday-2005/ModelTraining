@@ -1,0 +1,64 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Logs and local temp files
+*.log
+*.tmp
+*.temp
+
+# IDE/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Do NOT upload datasets/test samples
+# ==========================
+Data/*
+!Data/.gitkeep
+DatasetTools/Data/
+
+# Any nested dataset-style split folders if created elsewhere
+**/train/images/
+**/train/labels/
+**/valid/images/
+**/valid/labels/
+**/test/images/
+**/test/labels/
+
+# ==========================
+# Do NOT upload model files and training artifacts
+# ==========================
+ModelTraining/Pre_trainedModel/*
+!ModelTraining/Pre_trainedModel/.gitkeep
+ModelTraining/outputs/*
+!ModelTraining/outputs/paper_figures/
+ModelTraining/outputs/paper_figures/*
+!ModelTraining/outputs/paper_figures/.gitkeep
+VideoSplitterTools/outputs/*
+!VideoSplitterTools/outputs/.gitkeep
+VideoSplitterTools/video/*
+!VideoSplitterTools/video/.gitkeep
+
+# Common model/artifact formats
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+*.weights
+*.ckpt
+*.safetensors
+
+# Optional large media files
+*.mp4
+*.avi
+*.mov
+*.mkv
