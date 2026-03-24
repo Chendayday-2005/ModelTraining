@@ -62,3 +62,7 @@ VideoSplitterTools/video/*
 *.avi
 *.mov
 *.mkv
+
+# Private training notes
+yolo_annotation_guide.md
+yolo_finetune_guide.md
